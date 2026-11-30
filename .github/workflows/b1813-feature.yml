@@ -1,0 +1,74 @@
+name: Build B1813 feature
+on:
+  push:
+    branches: [b1813-feature-20261130]
+    paths: ['.github/workflows/b1813-feature.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install --quiet python-docx pillow
+      - name: Write and validate the report package
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from zipfile import ZipFile, ZIP_DEFLATED
+          from PIL import Image
+          from docx import Document
+          from docx.shared import Cm,Pt,RGBColor
+          from docx.oxml.ns import qn
+          from docx.enum.table import WD_TABLE_ALIGNMENT
+          base=Path('图片原图')
+          pics=sorted(base.glob('*'))
+          assert len(pics)==6 and all(x.stat().st_size>1048576 for x in pics)
+          name='土地科学与技术学院+B1813宿舍+专题报道'
+          out=Path('downloads');out.mkdir(exist_ok=True)
+          d=Document();sec=d.sections[0];sec.page_width=Cm(21);sec.page_height=Cm(29.7);sec.left_margin=sec.right_margin=Cm(2.2);sec.top_margin=Cm(1.7);sec.bottom_margin=Cm(1.6)
+          def fmt(p,t,sz=13,b=False,col='263930'):
+           r=p.add_run(t);r.bold=b;r.font.size=Pt(sz);r.font.name='微软雅黑';r._element.get_or_add_rPr().rFonts.set(qn('w:eastAsia'),'微软雅黑');r.font.color.rgb=RGBColor.from_string(col);p.paragraph_format.space_after=Pt(6);p.paragraph_format.line_spacing=1.32
+          def par(t,sz=13,b=False,col='263930',align=0):
+           p=d.add_paragraph();p.alignment=align;fmt(p,t,sz,b,col)
+          def h(t):par(t,17,True,'286249')
+          used=[]
+          def img(i,cap,w,h):
+           f=pics[i-1];used.append(f);a=Image.open(f);x,y=a.size;a.thumbnail((1800,1800));a=a.convert('RGBA');bg=Image.new('RGBA',a.size,'white');bg.alpha_composite(a);m=BytesIO();bg.convert('RGB').save(m,'JPEG',quality=93)
+           p=d.add_paragraph();p.alignment=1;p.paragraph_format.space_after=Pt(1);p.add_run().add_picture(BytesIO(m.getvalue()),width=Cm(min(w,h*x/y)));par(cap,10,False,'50675B',1)
+          par('中国农业大学十佳宿舍 · 1号公寓B1813',11,True,'526B5B',1)
+          par('聚星成河，向光而行',26,True,'204E3C',1)
+          par('清晨，B1813最先亮起的是一盏小台灯。有人赶早课，有人还在睡，先醒的人收好书包，轻轻带上门。来自四个学院、五个专业的六位舍友，课表很难拼到一起，却在一天天的相处里学会了给彼此留一份安静。')
+          img(1,'B1813宿舍合影。宿舍成员：吴雨臻、季泽玉、郇钧、陈易凡、任文盈、孙晓艺。',15.5,9.2)
+          h('明德铸心｜同一个问题，听见五种思路')
+          par('农业现代化，和自己所学的专业有什么关系？团日活动和党课上的话题，回到宿舍还可以接着聊。学土地的舍友关心耕地，学数学、电气和法学的舍友则能带来新的思路。六个人渐渐发现，把自己熟悉的概念讲给不同专业的人听，也是把问题想清楚的过程。')
+          par('宿舍有2名中共预备党员、2名入党积极分子、2名共青团员。在班级、学生会和志愿服务组织里，她们承担着不同的工作。回到同一间屋子，又都成了那个可以帮忙看一眼活动方案、听一遍发言的舍友。')
+          d.add_page_break()
+          h('勤学躬行｜把椅子拉近，把难题讲明白')
+          par('论文初稿写完，先请舍友读一遍。作者顺手略过的一个概念，往往正是读者停下来发问的地方。备赛时，大家也把作品拿回宿舍：思路清不清楚，哪一步还需要解释，先听身边这几位不同专业的听众怎么说。从“强农杯”到iGEM，一个人从赛场带回来的经验，成了下一位出发前可以借用的笔记。')
+          img(3,'从学科互助到科研竞赛，舍友们分享学习方法和备赛经验。',16,6.4)
+          par('如今，六人全部通过大学英语四级，最高629分；全员无挂科，两人位居各自年级前10%。宿舍里有国家奖学金、社会捐赠奖学金和学业奖学金的获得者，也始终有愿意坐下来陪同伴再看一遍初稿的人。')
+          img(4,'宿舍成员获得的部分奖学金与荣誉。',16,6.4)
+          d.add_page_break()
+          h('同心筑家｜门轻轻带上，通道始终留出来')
+          par('六种作息几乎能拼成二十四小时。继早起只开小灯之后，六人又给门装上免打孔自动闭门器，进出时伸手扶一下，让门轻轻合上。打扫也用不着等值日表：地上有灰，看到的人拿起扫帚；去阳台收衣服，就顺手把公共区域理整齐。学院宿舍文化节二等奖的奖状上，写的是大家共同的门牌号——B1813。')
+          par('安全也落在几个具体动作里。六人相约，最后一位离寝的同学关灯、拔下闲置充电器，做到人走断电。折叠桌靠边收，清洁工具用完归位，门口和楼道不堆物。每天进出的这条路，也是遇到紧急情况时必须保持畅通的消防疏散通道。')
+          img(6,'四个学院、五个专业，六位舍友共同组成B1813。',15.7,8)
+          d.add_page_break()
+          h('知行向野｜在乡村课堂，把话筒递给孩子')
+          par('一张实践照片里，舍友把话筒递到孩子面前，等他开口。从大学课堂走上乡村讲台，角色换了，听清对方的问题再作答的习惯还在。有人走进正丰社区参与活动，有人用视频日志记录息县实践。各自回来讲起见闻，同伴也借着这些故事，看见自己还没到过的地方。')
+          img(5,'从校园到社区、乡村，宿舍成员参与志愿服务和社会实践。',15.7,8.0)
+          par('六人参与志愿服务项目逾50人次，累计服务超过1000小时。团日活动里谈过的“强农报国”，由此有了更具体的模样：上好一堂课，认真记录一次走访，把专业所学用在眼前真实的问题上。')
+          par('十佳的“佳”，是温暖的“家”。将来，六张课表会通向不同的课堂和田野。她们愿意带走这个家的习惯：身边的人遇到难题，就把椅子拉近一点；到了需要自己的地方，就向前多走一步。',13,True,'286249')
+          doc=out/(name+'.docx');d.save(doc)
+          zpath=out/(name+'.zip')
+          with ZipFile(zpath,'w',ZIP_DEFLATED,compresslevel=1) as z:
+           z.write(doc,doc.name)
+           for n,f in enumerate(used,1):z.write(f,'图片原图/'+str(n).zfill(2)+' '+f.name[3:])
+          with ZipFile(zpath) as z:assert z.testzip() is None and z.read(doc.name)==doc.read_bytes() and len(z.namelist())==1+len(used)
+          assert len(Document(doc).inline_shapes)==len(used)
+          PY
+          git add downloads/*专题报道*
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add illustrated B1813 feature and submission package'
+          git push origin HEAD:b1813-feature-20261130
