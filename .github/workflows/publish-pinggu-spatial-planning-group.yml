@@ -1,0 +1,31 @@
+name: Publish Pinggu spatial planning group archive
+on:
+  push:
+    branches: [pinggu-spatial-planning-group-download-20261202]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the dataset, webpage and report
+        shell: bash
+        run: |
+          set -euo pipefail
+          source="https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/downloads/pinggu-spatial-planning-group"
+          files=(pinggu_spatial_planning_group_complete_20261202.zip SHA256SUMS)
+          for filename in "${files[@]}" README.md; do
+            curl --fail --silent --show-error --location --retry 4 "$source/$filename" --output "$filename"
+          done
+          sha256sum --check SHA256SUMS
+          unzip -tq "${files[0]}"
+          tag=pinggu-spatial-planning-group-complete-20261202
+          if gh release view "$tag" --json isDraft >/dev/null 2>&1; then
+            gh release upload "$tag" "${files[@]}" --clobber
+            gh release edit "$tag" --draft=false --latest=false
+          else
+            gh release create "$tag" "${files[@]}" --target "$GITHUB_SHA" --latest=false --title '平谷医疗空间规划 · 五人小组总交付' --notes-file README.md
+          fi
