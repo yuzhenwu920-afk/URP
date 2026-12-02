@@ -1,0 +1,33 @@
+name: Publish Pinggu traffic map and QGIS bundle
+on:
+  push:
+    branches: [pinggu-traffic-qgis-download-20261202]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and release the uploaded files
+        shell: bash
+        run: |
+          set -euo pipefail
+          source="https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/downloads/pinggu-traffic-web-qgis"
+          zip=pinggu_traffic_web_qgis.zip
+          html=pinggu_traffic_edge.html
+          for filename in "$zip" "$html" SHA256SUMS README.md; do
+            curl --fail --silent --show-error --location --retry 4 "$source/$filename" --output "$filename"
+          done
+          sha256sum --check SHA256SUMS
+          unzip -tq "$zip"
+          tag=pinggu-traffic-web-qgis-20261202
+          if gh release view "$tag" --json isDraft >/dev/null 2>&1; then
+            gh release upload "$tag" "$zip" "$html"
+            gh release edit "$tag" --draft=false --latest=false
+          else
+            gh release create "$tag" "$zip" "$html" --target "$GITHUB_SHA" --latest=false \
+              --title '平谷交通与就医地图 · Edge 与 QGIS 联动版' --notes-file README.md
+          fi
