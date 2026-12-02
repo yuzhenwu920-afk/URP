@@ -1,0 +1,31 @@
+name: Publish Pinggu age planning
+on:
+  push:
+    branches: [pinggu-age-planning-download-20261202]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Verify and publish the dataset, webpage and report
+        shell: bash
+        run: |
+          set -euo pipefail
+          source="https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/downloads/pinggu-age-planning"
+          files=(pinggu_age_planning_qgis_web.zip pinggu_traffic_edge.html pinggu_age_planning_report.pdf pinggu_age_resource_decisions.xlsx)
+          for filename in "${files[@]}" SHA256SUMS README.md; do
+            curl --fail --silent --show-error --location --retry 4 "$source/$filename" --output "$filename"
+          done
+          sha256sum --check SHA256SUMS
+          unzip -tq "${files[0]}"
+          tag=pinggu-age-planning-qgis-web-20261202
+          if gh release view "$tag" --json isDraft >/dev/null 2>&1; then
+            gh release upload "$tag" "${files[@]}" --clobber
+            gh release edit "$tag" --draft=false --latest=false
+          else
+            gh release create "$tag" "${files[@]}" --target "$GITHUB_SHA" --latest=false --title '平谷医疗与养老资源配置 · QGIS 与离线网页' --notes-file README.md
+          fi
