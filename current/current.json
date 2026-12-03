@@ -1,0 +1,11 @@
+{
+  "version": "20261203_v5",
+  "status": "acceptance-candidate",
+  "package": "18号线_20261203_v5.zip",
+  "sha256": "a78f27b200ba63dc00c235a5375cd9081fceeca100bf97a53e87e014f8fb8f82",
+  "pages": {
+    "defense": 14,
+    "report": 47
+  },
+  "qgis": "3.40.6-Bratislava"
+}
