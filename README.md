@@ -1,11 +1,11 @@
-# 北京地铁18号线｜当前交付
+# 北京地铁18号线｜当前汇报 v6
 
-当前版本为 **20261203_v5**，用于12月10日验收准备。
+当前版为 **20261203_v6**。PPT共28页，前22页按15分钟编排，最后6页为分站图、核查依据和海报总览。
 
-- [完整验收包 ZIP](current/18号线_20261203_v5.zip)
-- [14页答辩 PDF](current/line18-defense.pdf) · [可编辑 PPTX](current/line18-defense.pptx) · [讲稿](current/speaker-notes.md)
-- [47页详版报告 PDF](current/line18-report.pdf) · [可编辑 PPTX](current/line18-report.pptx)
-- [关键数字索引](current/key-numbers.csv) · [三站POI复核](current/three-station-poi-audit.csv) · [版本及校验值](current/current.json)
-- [验收口径与复现说明](current/acceptance-notes.md)
+- [完整汇报包 ZIP](current/18号线_20261203_v6.zip)
+- [汇报 PPTX](current/line18-defense.pptx) · [汇报 PDF](current/line18-defense.pdf) · [15分钟讲稿](current/speaker-notes.md)
+- [A1竖幅海报 PPTX](current/line18-A1-board.pptx) · [海报 PDF](current/line18-A1-board.pdf) · [300 dpi JPG](current/line18-A1-board-300dpi.jpg)
+- [研究逻辑、政策和图面说明](current/research-and-policy.md) · [版本清单和校验值](current/current.json)
+- [v5验收底板与详版报告](https://github.com/yuzhenwu920-afk/URP/tree/4623420/current) · [基础数字索引](current/key-numbers.csv)
 
-本分支的 current 目录只放一个现行版本。后续定稿使用日期与版本命名，并以同一提交替换 current 目录下载件和版本清单。历史版从Git版本记录回查。对外共享件提供汇总、图件和复现脚本，组内原始POI由C组保管。
+本版沿用已核验的18号线OSM分线路站位，QGIS制图使用EPSG:32650。现有证据支持先优化站网和接驳，霍营东—天通苑优先开展增站预研。

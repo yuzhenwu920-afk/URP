@@ -1,11 +1,11 @@
 {
-  "version": "20261203_v5",
-  "status": "acceptance-candidate",
-  "package": "18号线_20261203_v5.zip",
-  "sha256": "a78f27b200ba63dc00c235a5375cd9081fceeca100bf97a53e87e014f8fb8f82",
-  "pages": {
-    "defense": 14,
-    "report": 47
-  },
-  "qgis": "3.40.6-Bratislava"
+  "version": "20261203_v6",
+  "status": "presentation revision",
+  "package": "18号线_20261203_v6.zip",
+  "main_pages": 22,
+  "backup_pages": 6,
+  "full_pages": 28,
+  "board": "A1 portrait / JPG 300 dpi",
+  "evidence_commit": "4623420",
+  "sha256": "bf15214ee44952820fa8cdc2ddda9848b231ab6059fb98a8db1b7f9de0e226d4"
 }
