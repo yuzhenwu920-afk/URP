@@ -1,9 +1,11 @@
 {
-  "version": "20261203_v7",
+  "version": "20261203_v8",
+  "package": "18号线_20261203_v8.zip",
   "main_pages": 22,
-  "backup_pages": 10,
+  "appendix_pages": 10,
   "full_pages": 32,
-  "reference_count": 30,
-  "package": "18号线_20261203_v7.zip",
-  "sha256": "b4edd35f669f6a244a39b5ea6366c502c1a71c6368b38740647f9c8327c731ae"
+  "intervals": 10,
+  "points": 30,
+  "points_with_street_access": 27,
+  "sha256": "5a644d99391b4fe62029db1f06a8f0df2aa21bdbb622b3830c7b0d39bf645623"
 }
