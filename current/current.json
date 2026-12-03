@@ -1,11 +1,9 @@
 {
-  "version": "20261203_v6",
-  "status": "presentation revision",
-  "package": "18号线_20261203_v6.zip",
+  "version": "20261203_v7",
   "main_pages": 22,
-  "backup_pages": 6,
-  "full_pages": 28,
-  "board": "A1 portrait / JPG 300 dpi",
-  "evidence_commit": "4623420",
-  "sha256": "c7ff045741297b0ce0ac1080e8a530310d5cc0a0175aa4ff4993e2d7d063d39d"
+  "backup_pages": 10,
+  "full_pages": 32,
+  "reference_count": 30,
+  "package": "18号线_20261203_v7.zip",
+  "sha256": "b4edd35f669f6a244a39b5ea6366c502c1a71c6368b38740647f9c8327c731ae"
 }
