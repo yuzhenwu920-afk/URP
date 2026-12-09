@@ -1,17 +1,14 @@
-# 北京地铁18号线｜三维图件和行人视角
+# 北京地铁18号线｜多图层和实景证据
 
-第3页用真实轨道、11站和OSM建筑轮廓定位廊道。第9页把文华路相同坐标拆成用地和建筑、站口与步行网、公园与核查区。第12页定位两个改造片组，第13页把镜头降到1.65米并配局部鸟瞰。第20页把行人视图和原QGIS证据并排。
+第3页用全线三维廊道定位。第9页把文华路站域分为地表功能与建筑、站口与步行网络、公园和步行核查段。第12页用同一图式叠读住宅建成环境、到公交的步行可达和两个实施节点。每组图层沿用同一坐标、同一范围及同一投影视角。第13页是两个节点轴测，第20页是文华路实景和原QGIS步网。层间高度用于读图，数值通过平面GIS量测。
 
-几何来自EPSG:32650的项目QGIS工程和30块冻结OpenStreetMap快照。全线鸟瞰提取4656个建筑轮廓要素，文华路模型范围提取358个，重点区间提取328个。三维建筑统一展高，层距和宽度是制图表达。厂房、地物、道路的实际高程、材质、街景与公园入口需依据现场。地图计算距离和数量均在原平面GIS中获得。
+## 动态地图与实景
 
-文华路约32秒动画包含766帧镜头渲染，按全线推进、同址图层升降、候选出口、步行网穿行、文体场地核查顺序生成。人视段采用1.65米镜头，右上角红点对应镜头位置。橙线是基于已入库步行网的核查线，终点为文体场地附近路网代理位置。片中中文采用合成旁白，附中英字幕和独立音轨。
+动态地图中的橙线沿原GIS步网推进，展示D口、通行核查段、文体设施附近的顺序。实景照片独立标注拍摄场地和日期。视频采用顺序合成、固定色调、30帧／秒和缓动过渡。地铁出口周边照片可作为环境证据，公园真正开放的入口与过街条件通过现场核对。
 
-## 编辑与复现
+- 文华路站D口由N509FZ于2026-11-29拍摄。图像按比例缩放，CC BY-SA 4.0。[照片及作者](https://commons.wikimedia.org/wiki/File:Exit_D_of_Wenhualu_Station_(20261129160858).jpg) · [许可证](https://creativecommons.org/licenses/by-sa/4.0/)
+- 回龙观体育文化公园南区体育健身中心照片由潘之望拍摄，北京日报供稿，首都之窗在2023-08-17发布，用于核对场馆地面环境。[原报道](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202308/t20230817_3224193.html)
+- 公园田径场照片由田嘉硕于2024-10-16拍摄，展示居民散步与锻炼活动，版权归原作者及原机构。[原报道](https://picture.youth.cn/zxtj/202410/t20241017_15585600_2.htm)
+- 地图基础数据采用冻结的OpenStreetMap、项目QGIS几何及TCULU 2024。地图为EPSG:32650。[OSM署名与许可](https://www.openstreetmap.org/copyright) · [TCULU数据](https://zenodo.org/records/19042096) · [场地沿革](https://fgw.beijing.gov.cn/gzdt/fgzs/mtbdx/bzwlxw/202410/t20241021_3924340.htm)
 
-- `line18-spatial-scenes.blend` 为3个可编辑的Blender轴测源场景。各场景保留建筑、步网、地类和案例点位的独立集合。
-- `scene-data.json` 是QGIS导出的EPSG:32650坐标、分类和已知点位。`geometry-check.json`记录范围及要素数。
-- `render_axo.py` 使用Blender 4.3。其目录下放置 `scene-data.json`，设置 `LINE18_RENDER_CPU=1` 后运行 `blender --background --python render_axo.py`。
-- `motion.py` 采用ModernGL透视渲染。将 `scene-data.json`、`motion-narration.wav`、`motion-narration.json` 放在脚本同一目录，建立上一级 `publish`。环境安装ModernGL、NumPy、Pillow、mapbox-earcut、FFmpeg与Noto CJK后可重做动态画面。
-- `export_gis.py` 为GIS导出记录。项目原始结构中的输入为 `acceptance/v5/QGIS/line18.gpkg`、`acceptance/v5/复现`、`release/QGIS/文华路站域.gpkg` 及 `story/v8/deliver` 中的重点区间结果。开放地图须保留 © OpenStreetMap contributors 署名。
-
-[OSM资料及许可](https://www.openstreetmap.org/copyright) · [TCULU数据发布页](https://zenodo.org/records/19042096) · [文华路公园项目依据](https://fgw.beijing.gov.cn/gzdt/fgzs/mtbdx/bzwlxw/202410/t20241021_3924340.htm)
+PPT中六张轴测板各自是独立对象，可拖动、隐藏与重新排序。可视化源包附六张轴测PNG和对应平面图、QGIS提取的坐标、上版廊道及节点的Blender场景、板层与视频生成脚本。两张新闻照片的原件可在来源页查阅。

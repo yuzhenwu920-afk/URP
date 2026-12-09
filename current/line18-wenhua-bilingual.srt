@@ -1,24 +1,24 @@
 1
-00:00:00,000 --> 00:00:06,500
-从北京地铁十八号线全线，看向文华路站。
-The camera moves along Beijing Metro Line 18 to Wenhua Lu.
+00:00:00,000 --> 00:00:06,250
+从北京地铁十八号线，找到文华路站和附近的文体公园。
+Find Wenhua Lu Station and the sports park along Beijing Metro Line 18.
 
 2
-00:00:06,500 --> 00:00:12,850
-分开看用地和建筑、站口与步行网、公园和绿地。
-Three layers reveal land use, walking access and open space.
+00:00:06,250 --> 00:00:12,845
+用地和建筑在底层，上面叠进站口路网，再标公园和待核查的范围。
+Stack land and buildings, station access, and park destinations on the same map.
 
 3
-00:00:12,850 --> 00:00:19,200
-镜头来到行人高度，从文华路站候选出口附近出发。
-At eye level, the view starts near a mapped candidate exit.
+00:00:12,845 --> 00:00:19,095
+这里是实拍的文华路站D口。橙线沿地图中的步行网络向前。
+This is a photograph of Exit D. The orange line follows the mapped walking network.
 
 4
-00:00:19,200 --> 00:00:25,550
-沿地图中的步行网络向前，现场要查过街和通道能否走通。
-Follow the mapped network and check crossings and passageways on site.
+00:00:19,095 --> 00:00:25,539
+沿线先判断哪里要过街，哪里要核通道。图上的距离只是网络测算。
+Check crossings and passageways along the route. Distances come from the network model.
 
 5
-00:00:25,550 --> 00:00:31,900
-看到公园文体场地以后，再核对实际开放的入口。
-Approach the park sports area and verify which entrance is open.
+00:00:25,539 --> 00:00:31,937
+走向体育文化公园。这里已经有人运动，现场还要核对开放入口。
+The sports park is in use. Verify the open entrance before making access recommendations.
