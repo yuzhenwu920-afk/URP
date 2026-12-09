@@ -8,3 +8,5 @@
 - **20–27**　回测、增站比选、近期改造与研究结论
 
 使用PowerPoint放映时，点第18页右下方短片画面播放。PDF可点同页播放链接。图件或出场日期可在参考文献及索引表中核对。PDF已嵌入霞鹜文楷。在PowerPoint中编辑需要相同字体，可安装官方发布的 [霞鹜文楷 Medium](https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf)。
+
+整套采用示例页的米白底、深蓝灰标题与赭金分隔线。图表重点采用色卡的金黄、珊瑚橙、玫红与蓝色，图例对应各地图原来的分类。
