@@ -1,14 +1,15 @@
 {
-  "version": "20261209_v11",
-  "package": "line18-complete-20261209-v11.zip",
-  "main_pages": 14,
-  "appendix_pages": 18,
-  "full_pages": 32,
+  "version": "20261209_v12",
+  "package": "line18-complete-20261209-v12.zip",
+  "main_pages": 27,
+  "appendix_pages": 0,
+  "full_pages": 27,
   "intervals": 10,
   "points": 30,
   "points_with_street_access": 27,
-  "sha256": "6aa0b778761f42afde430f2b6b7753bedc170f3ba139ac6cb93f370df2ac7030",
-  "speaker_pages": 4,
-  "archive_files": 240,
-  "video_seconds": 32
+  "sha256": "ad2eca47c7efc211005a19b91fbd708960318e6c25c5d2f8b7ca3826f921af45",
+  "speaker_pages": 6,
+  "archive_files": 242,
+  "video_seconds": 32,
+  "presentation_seconds": 863
 }
