@@ -7,7 +7,7 @@
 当前版 **20261209_v16**。27页全部主讲，原备查图件并入历史、现状、未来三个部分。第1及27页沿用米白、深蓝灰及赭金配色的全线轴测，按01—11标注各站，第2页为三图导读，第7–8页对比沿线11站历史用地，第14页对照三站设施和路网，第15–17页展示11站步行地图，第18页为文华路拆层与32秒动态短片，第18、23页每层配局部放大图及图内引线，全套统一采用米白底、深蓝灰标题与赭金分隔线，第19页为11站综合海报，第24页讲两处实施节点，第25页为天通苑东三维地块核查。主讲拟用14分23秒（含短片），余37秒。第26页列小组分工与来源。完整包附QGIS工程、源图件、底表、复算代码、视频和组员图件。
 
 - [一页研究结论](current/line18-results.pdf) · [研究成果与实施建议](current/line18-results.md)
-- [完整项目资料 ZIP](https://github.com/yuzhenwu920-afk/URP/releases/download/line18-v16-20261209/line18-complete-20261209-v16.zip) · [版本和校验值](current/current.json)
+- 完整资料：[汇报、海报、讲稿与短片 ZIP](current/line18-v16-presentation.zip) · [GIS、图件、三维源场景与复核资料 ZIP](current/line18-v16-source-materials.zip) · [版本和校验值](current/current.json)。两个压缩包解压到同一位置。
 - [汇报 PPTX](current/line18-defense.pptx) · [汇报 PDF](current/line18-defense.pdf) · [第27页预览](current/line18-page27.jpg) · [15分钟讲稿 PDF](current/line18-speaker-notes.pdf) · [讲稿 Word](current/line18-speaker-notes.docx)
 - [11站综合海报 A2 PDF](current/line18-11-station-poster.pdf) · [海报编辑稿](current/line18-11-station-poster.pptx)
 - [思维导图 PDF](current/line18-study-map.pdf) · [图例读图说明](current/line18-figure-guide.md) · [2026政策核对](current/line18-policy-2026.md) · [美国案例和图面借鉴](current/line18-visual-approach.md)

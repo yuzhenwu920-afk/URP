@@ -1,16 +1,27 @@
 {
   "version": "20261209_v16",
-  "package": "line18-complete-20261209-v16.zip",
   "main_pages": 27,
   "appendix_pages": 0,
   "full_pages": 27,
   "intervals": 10,
   "points": 30,
   "points_with_street_access": 27,
-  "sha256": "c4422d9baa7f8920852673d20142a31911d8938cdf49ef06f0e2ad4a743dbee7",
   "speaker_pages": 6,
   "archive_files": 252,
   "video_seconds": 32,
   "presentation_seconds": 863,
-  "package_url": "https://github.com/yuzhenwu920-afk/URP/releases/download/line18-v16-20261209/line18-complete-20261209-v16.zip"
+  "packages": [
+    {
+      "name": "line18-v16-presentation.zip",
+      "title": "成套汇报与短片",
+      "bytes": 42497808,
+      "sha256": "5ad44a8df1e231127eb71c5f9c0c10b9b0e09d39dff4d632af4ecd3c8dc12ee1"
+    },
+    {
+      "name": "line18-v16-source-materials.zip",
+      "title": "GIS、图件与原始复核材料",
+      "bytes": 68761745,
+      "sha256": "62ec53cfc1212cb42eaa459dc21cca7221f6b639408cc8b8c1e2e73c70482edd"
+    }
+  ]
 }
