@@ -1,24 +1,24 @@
 1
-00:00:00,000 --> 00:00:06,880
-北京地铁十八号线文华路站附近，一座老市场变成了周末运动的去处。
-Near Wenhua Lu Station on Beijing Metro Line 18, a former market became a place for weekend sport.
+00:00:00,000 --> 00:00:06,500
+从北京地铁十八号线全线，看向文华路站。
+The camera moves along Beijing Metro Line 18 to Wenhua Lu.
 
 2
-00:00:06,880 --> 00:00:13,820
-二零一九年，公园北区先投用。二零二三年，原批发市场所在的南区开放。
-The north section opened in 2019. The south section, on the former wholesale market site, opened in 2023.
+00:00:06,500 --> 00:00:12,850
+分开看用地和建筑、站口与步行网、公园和绿地。
+Three layers reveal land use, walking access and open space.
 
 3
-00:00:13,820 --> 00:00:20,590
-把功能用地、步行路网和绿地叠在一起，就能看到哪里需要核查。
-Land use, the walking network and green space show where field checks are needed.
+00:00:12,850 --> 00:00:19,200
+镜头来到行人高度，从文华路站候选出口附近出发。
+At eye level, the view starts near a mapped candidate exit.
 
 4
-00:00:20,590 --> 00:00:27,250
-从地铁出口出发，检查能不能安全过街，再找到实际开放的公园入口。
-Check the station exit, the street crossing and the park gate that is open.
+00:00:19,200 --> 00:00:25,550
+沿地图中的步行网络向前，现场要查过街和通道能否走通。
+Follow the mapped network and check crossings and passageways on site.
 
 5
-00:00:27,250 --> 00:00:34,070
-实地走通这一段，再决定应该补步道、改过街，还是优化入口衔接。
-Walk it first, then decide whether to improve the footpath, crossing or gate connection.
+00:00:25,550 --> 00:00:31,900
+看到公园文体场地以后，再核对实际开放的入口。
+Approach the park sports area and verify which entrance is open.
