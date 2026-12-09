@@ -1,0 +1,4 @@
+﻿车站,研究半径_米,距主要道路中心线阈值_米,商业记录总数,阈值内商业记录数,阈值内占比_%,OSM道路类别
+文华路,800,75,531,442,83.24,trunk|primary|secondary|tertiary及列入底图的连接路
+回龙观东大街,800,75,485,404,83.3,trunk|primary|secondary|tertiary及列入底图的连接路
+天通苑,800,75,594,372,62.63,trunk|primary|secondary|tertiary及列入底图的连接路
