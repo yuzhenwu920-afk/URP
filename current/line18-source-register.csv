@@ -1,0 +1,13 @@
+﻿来源编号,数据对象,发布方或产品,年份或版本,空间形式,项目文件或表名,计算与核查口径,原始出处,汇报页码
+D01,线路、站点与站心,京港地铁、首都之窗、OSM,2025年开通；2026年归档,线、点，EPSG:32650,stations / tracks / cover_500,官方核站序；OSM站心按线路区分,https://xcx-www.mtr.bj.cn/service/line/distable/line-18.html,2、6、24–26
+D02,CLCD年际地表覆盖,Yang & Huang，CLCD 1.0.5,2010—2025，共16期,30米像元,复现/CLCD；年度覆盖面积.csv,不透水class 8；800米并集；以2010为基期,https://zenodo.org/records/18180184,5、6、27
+D03,TCULU功能用地,Xiong等，中国城市用地长时序 v3,2010、2015、2020、2024,项目统一10米计算格网,复现/功能用地；逐站四期功能用地.csv,正文用2010/2024；现状接驳叠加2024住宅和商业,https://zenodo.org/records/19042096,7–15、33、38
+D04,EULUC独立用地底图,Li & Chen，EULUC-China 2.0 v2,2022,矢量；栅格化到项目10米网格,euluc2022,住宅code 1用于独立口径对照,https://zenodo.org/records/15180905,11、36–38
+D05,站口与步行网络,OpenStreetMap开放路网，高德候选站口,2026年归档,拓扑线网与站口点,entrances_by_line / walk_reach / 复现/osm,按线路筛选；75米/分钟、15分钟、接网35米为模型参数,https://www.openstreetmap.org/relation/20010805,11–17、30、35、38
+D06,高德商业与设施样本,高德开放平台，C部分三站POI,2026-12-02采集,三站POI点；坐标转换至WGS84后投影,三站POI与统一站域复核.csv,800米、75米欧氏邻路；同址记录留有计数,https://lbs.amap.com/api/webservice/guide/api-advanced/search,10、31
+D07,CPTOND既有公交点,Wang等，CPTOND-2025,2025年6月基线,停靠点与交通网络矢量,pre_bus / pre_metro,两处距离为住宅样点至既有公交点模型距离,https://www.nature.com/articles/s41597-025-06505-4,16、18、19、32
+D08,车站一体化研究范围,北京市规划和自然资源委员会,2024年12月成文；2025年公开,规划设计指南（试行）,第2.0.3条，PDF第10页,车站中心800米范围；第2.0.4条另定义线路走廊,https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/szjgdjt/202503/P020250305537024787090.pdf#page=10,4、38、39
+D09,轨道政策监测尺度,北京市人民政府，京政发〔2026〕29号,2026年公开,交通“十五五”政策指标,主要预期指标第7项,500米人口和岗位覆盖；项目住宅用地另用面积分母,https://www.beijing.gov.cn/zhengce/gfxwj/202610/t20261012_4898783.html,3、4、38、39
+D10,轨道步行缓冲经验,El-Geneidy等，Transportation 41,2014,同行评议论文,DOI 10.1007/s11116-013-9508-z,约800米为文献所述常用车站缓冲,https://doi.org/10.1007/s11116-013-9508-z,4、38、39
+D11,文华路项目资料,北京市发改委转载中青报·中青网,2024-10-21报道,项目公开报道,项目名称与公开节点核对,老市场向文体园转变的案例核证,https://fgw.beijing.gov.cn/gzdt/fgzs/mtbdx/bzwlxw/202410/t20241021_3924340.htm,33–35
+R01,三尺度步行复算,第1组更新版，沿用原模型与归档路网,用地2022/2024；路网2026,三个站心圆；像元与面积统计,walkability_scale_v21 / line18-walkability-500-800-1000.csv,99条；分母为对应圈内住宅或商业面积；零分母留空,,11–15、38
