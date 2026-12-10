@@ -1,14 +1,12 @@
 {
-  "version": "20261210_v19",
-  "main_pages": 18,
-  "appendix_index_page": 19,
-  "appendix_figure_pages": 17,
+  "version": "v20",
+  "main_pages": 21,
+  "appendix_index": 22,
+  "appendix_notes_pages_covered": 15,
   "full_pages": 36,
-  "speaker_pages": 7,
-  "planned_seconds": 693,
-  "presentation_package": {
-    "name": "line18-v19-presentation.zip",
-    "bytes": 30527758,
-    "sha256": "1f9b5e1aa7074fbf28b4f7c15a548df1397e95a130592b8dc9ab2132eeba8fae"
+  "planned_seconds": 774,
+  "zip": {
+    "name": "line18-v20-presentation.zip",
+    "sha256": "2d53fd93e0f9295e68038c263425f4eaecc628345f7ea024a703d7b83ad97c74"
   }
 }
