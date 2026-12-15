@@ -1,12 +1,1 @@
-{
-  "version": "v22-final",
-  "main_pages": 22,
-  "total_pages": 39,
-  "group_page": 22,
-  "package": {
-    "name": "line18-v22-final.zip",
-    "bytes": 58230515,
-    "sha256": "8f13dc5f8bdcea9d53687091b780a4c4f02fec70a6f286c03c1a885042070df8",
-    "entries": 104
-  }
-}
+{"version": "v23", "package": "国土空间规划理论课小组作业第一组 吴雨臻 土地241 2024321010307.zip", "sha256": "8b3f006d0ab5a54aeb362bd90e25a37c0e30552e0cd65846ccf2835a2ca8e2ab"}
