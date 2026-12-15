@@ -1,12 +1,13 @@
-# 北京地铁18号线｜绿色出行与职住接驳
+# 国土空间规划理论课小组作业｜第一组
 
-**v21 · 22页正文 · 39页含附录 · 预计13分14秒**
+**吴雨臻 · 土地241 · 2024321010307**
 
-第1组组长吴雨臻。以“18号线通车后，最后1公里卡在哪”贯穿。历史对照用2010/2024年，硬化年度序列到2025年，2026年看现状路网。800米为正文主尺度，500米和1,000米用于并列复算。
+北京地铁18号线沿线用地演变与职住接驳。最终答辩 PDF 共 39 页，正文 22 页，第 22 页为小组分工与对应成果。
 
-- [汇报PPTX](current/line18-defense.pptx) · [汇报PDF](current/line18-defense.pdf) · [逐页讲稿PDF](current/line18-speaker-notes.pdf) · [附录答辩稿PDF](current/line18-appendix-defense.pdf)
-- [整套汇报ZIP](current/line18-v21-presentation.zip) · [三尺度逐站复算CSV](current/line18-walkability-500-800-1000.csv) · [尺度依据与复算说明](current/line18-scope-method.md)
+- [最终提交整包 ZIP](current/line18-v22-final.zip) · [最终答辩 PDF](current/line18-defense.pdf) · [可编辑 PPTX](current/line18-defense.pptx)
+- [数据来源、数据处理与研究设计 PDF](current/line18-research-methods.pdf) · [研究技术路线图 PDF](current/line18-research-flowchart.pdf) · [流程图 PNG](current/line18-research-flowchart.png)
+- [数据来源台账 CSV](current/line18-source-register.csv) · [三尺度复算 CSV](current/line18-walkability-500-800-1000.csv) · [空间数据库 GPKG](current/line18-evidence.gpkg)
 
-第12—14页为QGIS新版西中东走读地图。第19页把证据、措施和验收并列展示，第22页列小组分工，第23页进入附录，第38页解释三种半径，第39页对照数据库和数据来源。
+ZIP 内含 QGIS 工程、数据库、来源台账、土地栅格、30 块 OSM 冻结数据、科目相关政策原文、三尺度复算和专题制图代码、11 张专题图与文华路案例短片。原始高德 POI 记录由组内留存，交付收录校核汇总和邻路统计。解压后从包内 README 查看各文件位置和复算命令。
 
-[可在QGIS中打开的GeoPackage](current/line18-evidence.gpkg) · [数据来源台账CSV](current/line18-source-register.csv)
+[完整包 SHA-256 与版本信息](current/current.json)
