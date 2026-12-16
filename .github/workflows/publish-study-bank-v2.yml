@@ -1,0 +1,28 @@
+name: Publish spatial planning review
+on:
+  push:
+    branches: [spatial-planning-question-bank-v2]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish review files
+        run: |
+          set -euo pipefail
+          files=(planning-review-v2.zip platform-and-classroom-49.docx platform-and-classroom-49.md)
+          for f in "${files[@]}" README.md; do
+            curl -fsSL --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/downloads/spatial-planning-review-v2/$f" -o "$f"
+          done
+          unzip -tq "${files[0]}"
+          tag=spatial-planning-review-v2
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" "${files[@]}" --clobber
+            gh release edit "$tag" --draft=false --latest=false
+          else
+            gh release create "$tag" "${files[@]}" --target "$GITHUB_SHA" --latest=false --title '国土空间规划复习题库 v2 · 专项 49 题与历史 130 题' --notes-file README.md
+          fi
